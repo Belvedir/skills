@@ -222,7 +222,7 @@ Verify whichever halves you set up.
 
 **Tracing:**
 1. Run traced work inside a session, then `flush()`.
-2. Raw spans show under Data → Traces immediately; the linked conversation appears under Data → Conversations within seconds.
+2. Raw spans show under Observability → Traces immediately; the linked conversation appears under Observability → Conversations within seconds.
 3. Tasks and task groups form **~30 seconds after the session goes quiet**; don't debug earlier than that.
 
 **Inference:** make one routed call and confirm it came back through Belvedir. Use a model the app actually calls (this also creates that model's router, so don't test with a model you won't use):
